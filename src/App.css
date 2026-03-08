@@ -1,0 +1,104 @@
+:root {
+  /* ===== PALETA PRINCIPAL ===== */
+  --fondo-gradiente-1: #0f2027;
+  --fondo-gradiente-2: #203a43;
+  --fondo-gradiente-3: #2c5364;
+
+  --card: #ffffff;
+  --texto: #1f2933;
+
+  --rojo: #c73a2f;
+  --verde: #4f8f6f;
+  --azul: #3a7bd5;
+  --naranja: #f28c28;
+
+  --gris-suave: #e5e7eb;
+  --texto-secundario: #4b5563;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", sans-serif;
+
+  /* ===== NUEVO FONDO PROFESIONAL ===== */
+  background: linear-gradient(
+    135deg,
+    var(--fondo-gradiente-1),
+    var(--fondo-gradiente-2),
+    var(--fondo-gradiente-3)
+  );
+
+  color: var(--texto);
+}
+
+.app {
+  width: 100%;
+}
+
+/* ===== SECCIONES GENERALES ===== */
+section {
+  padding: 4rem 8%;
+}
+
+h1,
+h2 {
+  margin-bottom: 1rem;
+  color: #ffffff; /* blanco para que contraste con el fondo oscuro */
+}
+
+/* ===== TARJETAS ===== */
+.card {
+  background: var(--card);
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== ABSTRACT ===== */
+.abstract-section {
+  max-width: 950px;
+  margin: 0 auto 4rem auto;
+  padding: 2.5rem 3rem;
+  background: var(--card);
+  border-radius: 20px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.18);
+}
+
+.abstract-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 3px solid var(--azul);
+  display: inline-block;
+  padding-bottom: 0.3rem;
+  color: var(--texto);
+}
+
+.abstract-section p {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: var(--texto-secundario);
+  margin-bottom: 1.2rem;
+  text-align: justify;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  section {
+    padding: 3rem 6%;
+  }
+
+  .abstract-section {
+    padding: 2rem;
+  }
+
+  .abstract-section p {
+    font-size: 1rem;
+  }
+}
+
